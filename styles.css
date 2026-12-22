@@ -59,7 +59,7 @@ a {
 }
 
 .subtext {
-    font-size: 24px;
+    font-size: 20px;
     color: #E5E7EB;
 }
 
@@ -96,6 +96,11 @@ a {
 .imgs {
     display: flex;
     gap: 64px;
+}
+
+.text {
+    font-size: 24px;
+    font-style: italic;
 }
 
 .img{
