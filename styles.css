@@ -118,16 +118,16 @@ a {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding: 128px 0;
+    padding: 64px 0;
 }
 
 .act_quote {
-    max-width: 600px;
+    max-width: 800px;
     height: auto;
 }
 
 .speaker {
-     width: 600px;
+     width: 800px;
     display: flex;
     justify-content: flex-end;
 }
@@ -135,4 +135,59 @@ a {
  p {
     font-weight: 700;
     font-size: 24px;
+}
+
+.action_time {
+    background-color: #3882F6;
+    padding: 32px 64px;
+    margin: 75px auto;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 8px;
+    gap: 512px;
+}
+
+.section_1 {
+    display: flex;
+    flex-direction: column;
+}
+
+.section_2{
+    display: flex;
+    align-items: end;
+}
+
+.sub-header {
+    font-size: 24px;
+    font-weight: bold;
+    color: #F9FAF8;
+}
+
+.signup_2 {
+    border-radius: 8px;
+    padding: 8px 24px;
+    border-color: #F9FAF8;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #3882F6;
+    color: #F9FAF8;
+    align-self: flex-end;
+}
+
+.subtext_2 {
+    font-size: 16px;
+    color: #E5E7EB;
+}
+
+.footer {
+    background-color: rgb(22, 20, 20);
+    display: flex;
+    justify-content: center;
+    padding: 32px 0;
+}
+
+.footer_text {
+    font-size: 24px;
+    font-style: italic;
+    color: #F9FAF8;
 }

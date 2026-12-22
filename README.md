@@ -1,1 +1,1 @@
-# landing-page
+Project made after learning CSS and Flexbox regarding designing a whole webpage.
